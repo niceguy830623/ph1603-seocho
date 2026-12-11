@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서초 PH1603 프라이빗 오뜨 갤러리</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css">
+<style>
+
+body{margin:0;font-family:'Pretendard','Noto Sans KR',system-ui,sans-serif;word-break:keep-all;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+a{color:inherit}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;box-sizing:border-box;padding:0 28px;border-radius:12px;font-weight:700;font-size:17px;letter-spacing:-.01em;text-decoration:none;transition:filter .15s ease}
+.cta:hover{filter:brightness(1.07)}
+.cta.o{background:transparent;color:#E3D3A8;border:1.5px solid #C9B27C}
+.cta.ov{background:rgba(14,20,34,.55);color:#F5F2EB;border:1.5px solid #E3D3A8}
+.cta.p{background:#C9B27C;color:#1A2438;border:1.5px solid #C9B27C}
+.cta.l{min-height:62px;padding:0 40px;font-size:20px;gap:12px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.sec{padding:84px 0}
+.lab{font-size:13px;letter-spacing:.2em;color:#7F6A3E;font-weight:700}
+.lab b{font-weight:700;margin-right:10px}
+.ttl{margin:10px 0 0;font-size:clamp(24px,4.6vw,36px);font-weight:800;line-height:1.35;color:#1A2438;letter-spacing:-.025em}
+.ttl::after{content:"";display:block;width:40px;height:3px;background:#C9B27C;margin-top:16px}
+.kick{font-size:12px;letter-spacing:.2em;font-weight:700;color:#C9B27C}
+.tbl{width:100%;border-collapse:collapse;font-size:15px;line-height:1.65;background:transparent}
+.tbl th{background:transparent;color:#1A2438;font-weight:700;font-size:13px;letter-spacing:.04em;text-align:left;padding:0 12px 10px;border-bottom:2px solid #1A2438}
+.tbl td{padding:15px 12px;border-bottom:1px solid #D9D3C4;color:#232A3A;text-align:left}
+.tbl td.k{width:30%;color:#5C5546;font-weight:500}
+.tbl td.c{text-align:left}
+.tbl.num th,.tbl.num td{text-align:center}
+.tbl tr.hl td{background:#EFE8D6}
+.note{margin:14px 0 0;font-size:13px;line-height:1.7;color:#6C6A62}
+.rail{scrollbar-width:thin}
+.cap{margin:10px 0 0;font-size:13px;color:#6C6A62}
+.row{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+.li{padding:16px 0;border-top:1px solid #D9D3C4}
+.li b{display:block;font-size:17px;font-weight:700;color:#1A2438}
+.li span{display:block;margin-top:4px;font-size:15px;line-height:1.7;color:#3D3A33}
+.stk{position:sticky;bottom:0;z-index:30;background:#1A2438;border-top:1px solid rgba(201,178,124,.55);padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:center}
+.stk-t{min-width:0;line-height:1.35;margin-right:10px;color:#F5F2EB}
+.stk .cta{flex:none;min-height:50px;padding:0 24px;font-size:16px}
+@media(max-width:560px){.stk-t{display:none}.stk .cta{flex:1 1 0;padding:0 8px}}
+.pin{position:absolute;transform:translate(-50%,-50%);aspect-ratio:1;border-radius:50%;border:3px solid #F2C14E;box-sizing:border-box;box-shadow:0 0 0 2px #1A2438,inset 0 0 0 2px #1A2438;background:rgba(242,193,78,.3);pointer-events:none}
+.pin::after{content:"";position:absolute;left:-3px;top:-3px;right:-3px;bottom:-3px;border-radius:50%;border:3px solid #F2C14E;animation:pinpulse 2.2s ease-out infinite}
+@keyframes pinpulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+.seal{position:relative;flex:1 1 0;min-width:0;max-width:180px;aspect-ratio:1;container-type:inline-size}
+.seal svg{position:absolute;left:0;top:0;width:100%;height:100%}
+.seal-in{position:absolute;left:0;top:0;right:0;bottom:0;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1cqw 14cqw 0}
+.seal-n{font-size:28cqw;line-height:1;font-weight:800;color:#E3D3A8;letter-spacing:-.02em}
+.seal-l{display:block;width:12cqw;height:1.2cqw;background:#C9B27C;margin:3.4cqw 0 3.8cqw}
+.seal-t{font-size:13.2cqw;line-height:1.24;font-weight:700;color:#F5F2EB;letter-spacing:-.02em}
+.shine{position:relative;overflow:hidden}
+.shine::after{content:"";position:absolute;top:0;bottom:0;left:-45%;width:30%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(227,211,168,.24) 50%,rgba(255,255,255,0));transform:skewX(-18deg);animation:shine 3.2s ease-in-out infinite;pointer-events:none}
+.shine .wrap{position:relative;z-index:1}
+.glow{animation:btnglow 2s ease-out infinite}
+@keyframes shine{0%{left:-45%}55%,100%{left:125%}}
+@keyframes btnglow{0%{box-shadow:0 0 0 0 rgba(201,178,124,.65)}70%,100%{box-shadow:0 0 0 14px rgba(201,178,124,0)}}
+@media(prefers-reduced-motion:reduce){.pin::after{animation:none;opacity:0}.shine::after{animation:none;opacity:0}.glow{animation:none}}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{display:inline-block;padding:9px 14px;border:1px solid #D9D3C4;background:#F5F2EB;border-radius:999px;font-size:14px;font-weight:700;color:#1A2438;line-height:1.3}
+.tbl.sm th,.tbl.sm td{padding-left:6px;padding-right:6px}
+.tbl.sm td{font-size:15px}
+.tbl .py{font-size:12.5px;color:#6C6A62}
+.callbar{padding-top:26px;padding-bottom:26px;display:flex;flex-wrap:wrap;gap:14px 32px;align-items:center;justify-content:space-between}
+.callk{font-size:clamp(24px,6.2vw,34px);font-weight:800;letter-spacing:.16em;line-height:1;color:#E3D3A8}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+@media(max-width:700px){.callbar{flex-direction:column;justify-content:center;text-align:center}.btnrow{width:100%}.btnrow .cta{flex:1 1 0;padding:0 10px}}
+
+</style>
+</head>
+<body>
+<div style="width:100%;background:#FFFFFF;color:#232A3A;font-family:'Pretendard','Noto Sans KR',system-ui,sans-serif">
+
+<!-- GIFT BANNER -->
+<div style="background:#1A2438;color:#F5F2EB">
+<div class="wrap" style="padding-top:11px;padding-bottom:11px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:center;text-align:center">
+<span style="font-size:15px">방문 상담 시 <b style="color:#E3D3A8">백화점 상품권 1만원</b></span>
+<span style="border:1px solid #C9B27C;color:#E3D3A8;font-size:12.5px;font-weight:700;padding:2px 11px;border-radius:999px">선착순 30명</span>
+</div>
+</div>
+
+<!-- HERO -->
+<section style="position:relative;background:#1A2438;color:#FFFFFF;overflow:hidden">
+<img src="assets/hero_aerial.png" alt="서초 PH1603 조감도 (CG)" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 48%">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,34,0.55) 0%,rgba(14,20,34,0.08) 30%,rgba(14,20,34,0.08) 52%,rgba(14,20,34,0.82) 100%)"></div>
+<div class="wrap" style="position:relative;min-height:640px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;padding-top:28px;padding-bottom:36px">
+<div>
+<div style="font-size:clamp(36px,7vw,58px);font-weight:500;letter-spacing:0.06em;line-height:1">PH1603</div>
+<div style="margin-top:8px;font-size:14px;letter-spacing:0.55em;font-weight:500">SEOCHO</div>
+</div>
+<div>
+<p style="margin:0;font-size:clamp(26px,5vw,44px);font-weight:800;line-height:1.3;letter-spacing:-.03em">서초 남부터미널역 도보 약 3분<br>선시공 후분양 · 즉시 입주</p>
+<p style="margin:12px 0 0;font-size:16px;line-height:1.6;color:#EDE8DC">서울 서초구 서초동 1603-56 외 5필지 · 124세대</p>
+<div class="btnrow" style="margin:22px 0 0;gap:12px;justify-content:flex-start">
+<a class="cta ov" href="tel:16668226"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>전화 상담</a>
+<a class="cta p" href="https://naver.me/GxrqhtqD" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg>관심고객등록</a>
+</div>
+<p style="margin:14px 0 0;font-size:12px;color:#DCD7CA">※ 이미지는 CG로 실제 시공된 상품과 다를 수 있습니다.</p>
+</div>
+</div>
+</section>
+
+<!-- BENEFIT -->
+<section style="background:#F5F2EB">
+<div class="wrap" style="padding-top:52px;padding-bottom:48px">
+<div class="lab">BENEFIT</div>
+<h2 class="ttl">입주 혜택</h2>
+<div style="margin:28px 0 0;display:flex;align-items:center;justify-content:center;gap:clamp(8px,3vw,36px)">
+<div class="seal"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#1A2438"/><circle cx="100" cy="100" r="90" fill="none" stroke="#C9B27C" stroke-width="3"/><circle cx="100" cy="100" r="82" fill="none" stroke="#C9B27C" stroke-width="1" stroke-opacity=".6"/><rect x="96" y="11" width="8" height="8" fill="#C9B27C" transform="rotate(45 100 15)"/><rect x="96" y="181" width="8" height="8" fill="#C9B27C" transform="rotate(45 100 185)"/></svg><div class="seal-in"><span class="seal-n">01</span><span class="seal-l"></span><span class="seal-t">즉시 입주</span></div></div>
+<div class="seal"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#1A2438"/><circle cx="100" cy="100" r="90" fill="none" stroke="#C9B27C" stroke-width="3"/><circle cx="100" cy="100" r="82" fill="none" stroke="#C9B27C" stroke-width="1" stroke-opacity=".6"/><rect x="96" y="11" width="8" height="8" fill="#C9B27C" transform="rotate(45 100 15)"/><rect x="96" y="181" width="8" height="8" fill="#C9B27C" transform="rotate(45 100 185)"/></svg><div class="seal-in"><span class="seal-n">02</span><span class="seal-l"></span><span class="seal-t">잔금 유예</span></div></div>
+<div class="seal"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#1A2438"/><circle cx="100" cy="100" r="90" fill="none" stroke="#C9B27C" stroke-width="3"/><circle cx="100" cy="100" r="82" fill="none" stroke="#C9B27C" stroke-width="1" stroke-opacity=".6"/><rect x="96" y="11" width="8" height="8" fill="#C9B27C" transform="rotate(45 100 15)"/><rect x="96" y="181" width="8" height="8" fill="#C9B27C" transform="rotate(45 100 185)"/></svg><div class="seal-in"><span class="seal-n">03</span><span class="seal-l"></span><span class="seal-t">입주지원금 지급</span></div></div>
+</div>
+<p class="note" style="margin-top:28px;text-align:center">※ 혜택 내용은 사정에 따라 변경되거나 종료될 수 있으며, 세부 조건은 상담 시 안내해 드립니다.</p>
+</div>
+</section>
+
+<!-- 01 OVERVIEW -->
+<section class="sec" style="background:#FFFFFF">
+<div class="wrap">
+<div class="lab"><b>01.</b>PROJECT OVERVIEW</div>
+<h2 class="ttl">서초구 서초동 1603-56 외 5필지<br>124세대 공동주택</h2>
+<div class="row" style="margin:28px 0 0">
+<div style="flex:1.2 1 420px;min-width:0">
+<table class="tbl">
+<tbody>
+<tr><td class="k">사업명</td><td class="c">PH1603 서초 도시형생활주택</td></tr>
+<tr><td class="k">위치</td><td class="c">서울특별시 서초구 서초동 1603-56 외 5필지</td></tr>
+<tr><td class="k">시공 / 시행 / 신탁</td><td class="c">효성중공업 / ㈜와이즈프라퍼티 / 한국자산신탁㈜</td></tr>
+<tr><td class="k">대지 / 연면적</td><td class="c">4,763.20㎡ / 28,347.86㎡</td></tr>
+<tr><td class="k">용적률 / 건폐율</td><td class="c">236.35% / 34.33%</td></tr>
+<tr><td class="k">건축규모</td><td class="c">지하 5층 · 지상 16층</td></tr>
+<tr><td class="k">세대구성</td><td class="c">도시형생활주택 124세대 + 근린생활시설·문화집회시설 77호</td></tr>
+<tr><td class="k">주차대수</td><td class="c">총 226대 (주택 154대) · 전체 자주식 · 세대당 약 1.24대</td></tr>
+</tbody>
+</table>
+</div>
+<div style="flex:1 1 340px;min-width:0"><img src="assets/overview_aerial.png" alt="서초 PH1603 조감도 (해질녘 CG)" style="display:block;width:100%;aspect-ratio:1039/1122;object-fit:cover"><div class="cap">조감도 (CG)</div></div>
+</div>
+<p class="note">※ 조감도는 소비자의 이해를 돕기 위한 CG로 실제 시공된 상품과 다를 수 있습니다. 표기 내용은 분양 안내자료 기준입니다.</p>
+</div>
+</section>
+
+<!-- 02 LOCATION -->
+<section id="location" class="sec" style="background:#FFFFFF">
+<div class="wrap">
+<div class="lab"><b>02.</b>LOCATION</div>
+<h2 class="ttl">서초의 중심 입지</h2>
+<div style="position:relative;max-width:640px;margin:28px auto 0;border:1px solid #D9D3C4;overflow:hidden">
+<img src="assets/location_map.png" alt="PH1603 위치도: 남부터미널역 도보 약 3분" style="display:block;width:100%;aspect-ratio:1171/1265;object-fit:cover">
+<svg viewBox="0 0 1171 1265" preserveAspectRatio="none" aria-hidden="true" style="position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none">
+<line x1="497" y1="689" x2="538" y2="664" stroke="#1A2438" stroke-width="9" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+<line x1="497" y1="689" x2="538" y2="664" stroke="#F2C14E" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+</svg>
+<span class="pin" style="left:47.65%;top:51.4%;width:8.4%"></span>
+<span class="pin" style="left:40.99%;top:55.5%;width:5.2%"></span>
+<div style="position:absolute;left:12px;top:12px;background:#1A2438;color:#FFFFFF;padding:9px 14px;border-radius:10px;line-height:1.25">
+<div style="font-size:12px;color:#E3D3A8">남부터미널역</div>
+<div style="font-size:18px;font-weight:700">도보 약 3분</div>
+</div>
+</div>
+<div style="margin:28px auto 0;max-width:640px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px">
+<div class="li"><b>교통</b><span>남부터미널역 도보 약 3분</span></div>
+<div class="li"><b>광역</b><span>교대역 · 양재역 · 서초IC</span></div>
+<div class="li"><b>교육</b><span>8학군 · 대치동 학원가</span></div>
+<div class="li"><b>문화·의료</b><span>예술의전당 · 서울성모병원</span></div>
+</div>
+<p class="note" style="max-width:640px;margin:14px auto 0">※ 거리·소요 시간은 분양 안내자료 기준이며 달라질 수 있습니다. 학교 배정은 관할 교육청 기준에 따릅니다.</p>
+</div>
+</section>
+
+<!-- 03 NAMBU TERMINAL -->
+<section class="sec" style="background:#F5F2EB">
+<div class="wrap">
+<div class="lab"><b>03.</b>NAMBU TERMINAL DEVELOPMENT</div>
+<h2 class="ttl">남부터미널 일대 활성화</h2>
+<img src="assets/nambu_dev.png" alt="남부터미널 일대 복합개발 구상 (AI 가상 이미지)" style="display:block;width:100%;margin:28px 0 0;aspect-ratio:16/9;object-fit:cover;object-position:50% 55%">
+<div class="cap">구상도 · 가상의 AI 이미지</div>
+<div class="row" style="margin:22px 0 0;gap:0 28px">
+<div class="li" style="flex:1 1 200px"><b>역세권 활성화</b></div>
+<div class="li" style="flex:1 1 200px"><b>문화·예술 연계</b></div>
+<div class="li" style="flex:1 1 200px"><b>보행친화 거리</b></div>
+</div>
+<p class="note">※ 가상의 AI 이미지로 실제와 다를 수 있습니다. 개발계획은 관계기관 발표 기준이며 변경·지연 또는 취소될 수 있습니다.</p>
+</div>
+</section>
+
+<!-- CALL BAR -->
+<section class="shine" style="background:#1A2438;color:#F5F2EB">
+<div class="wrap callbar">
+<div class="callk">PH1603 SEOCHO</div>
+<div class="btnrow">
+<a class="cta o" href="tel:16668226"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>전화 상담</a>
+<a class="cta p glow" href="https://naver.me/GxrqhtqD" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg>관심고객등록</a>
+</div>
+</div>
+</section>
+
+<!-- 04 UNIT PLAN -->
+<section id="plan" class="sec" style="background:#FFFFFF">
+<div class="wrap">
+<div class="lab"><b>04.</b>UNIT PLAN</div>
+<h2 class="ttl">전용 59㎡ 중심<br>단 124세대의 주거 설계</h2>
+<h3 style="margin:56px 0 0;font-size:22px;font-weight:800;line-height:1.4;color:#1A2438;letter-spacing:-.02em">59A TYPE <span style="font-weight:400;font-size:16px;color:#6C6A62">· 3BAY 판상형 설계와 풍부한 수납공간 · 주력 세대 84세대</span></h3>
+<div class="row" style="margin:18px 0 0;align-items:center">
+<div style="flex:1.2 1 420px;min-width:0"><img src="assets/plan_59a.png" alt="59A 타입 평면도" style="display:block;width:100%;aspect-ratio:1039/648;object-fit:cover;border:1px solid #D9D3C4"></div>
+<div style="flex:1 1 340px;min-width:0">
+<div class="lab" style="margin:0 0 12px">CHECK POINT</div>
+<div class="chips"><span>3BAY 판상형 설계</span><span>발코니 기본 확장</span><span>맞춤형 침실 활용</span><span>풍부한 수납공간</span><span>독립형 다용도실</span></div>
+</div>
+</div>
+
+<h3 style="margin:56px 0 0;font-size:22px;font-weight:800;line-height:1.4;color:#1A2438;letter-spacing:-.02em">59B TYPE <span style="font-weight:400;font-size:16px;color:#6C6A62">· 2BAY 코너 타워형 설계와 넓은 실사용 공간 · 코너 세대 29세대</span></h3>
+<div class="row" style="margin:18px 0 0;align-items:center">
+<div style="flex:0 1 340px;width:100%;max-width:340px"><img src="assets/plan_59b.png" alt="59B 타입 평면도" style="display:block;width:100%;aspect-ratio:829/1170;object-fit:cover;border:1px solid #D9D3C4"></div>
+<div style="flex:1 1 360px;min-width:0">
+<div class="lab" style="margin:0 0 12px">CHECK POINT</div>
+<div class="chips"><span>2BAY 코너 타워형</span><span>실사용 약 82.07㎡(24.83평)</span><span>발코니 기본 확장</span><span>대형 현관 팬트리</span><span>넉넉한 드레스룸</span><span>독립형 다용도실</span></div>
+</div>
+</div>
+<h3 style="margin:56px 0 0;font-size:22px;font-weight:800;line-height:1.4;color:#1A2438;letter-spacing:-.02em">타입별 면적 요약</h3>
+<table class="tbl num sm" style="margin:18px 0 0;max-width:560px">
+<thead><tr><th>TYPE</th><th>세대수</th><th>전용면적</th><th>실사용면적</th></tr></thead>
+<tbody>
+<tr><td><b>59A</b></td><td>84</td><td>59.70㎡<br><span class="py">(18.06평)</span></td><td>77.55㎡<br><span class="py">(23.45평)</span></td></tr>
+<tr><td><b>59B</b></td><td>29</td><td>59.79㎡<br><span class="py">(18.09평)</span></td><td>82.07㎡<br><span class="py">(24.83평)</span></td></tr>
+</tbody>
+</table>
+<p class="note" style="margin-top:12px">※ 그 외 59GA·59PA·59PB·59C·127P 타입(11세대)은 상담 시 안내해 드립니다.</p>
+<p class="note">※ 면적과 세대수는 분양 안내자료 기준이며 계약 시 공급계약서가 우선합니다. 평면도는 소비자의 이해를 돕기 위한 이미지로 실제 시공과 다를 수 있습니다. 잔여 세대는 전화로 확인해 주세요.</p>
+</div>
+</section>
+
+<!-- 05 MODEL UNIT -->
+<section class="sec" style="background:#F5F2EB;padding-bottom:40px">
+<div class="wrap">
+<div class="lab"><b>05.</b>MODEL UNIT</div>
+<h2 class="ttl">현장 모델 세대 (59㎡ A·B타입)<br>직접 촬영한 사진과 영상</h2>
+<p style="margin:10px 0 0;font-size:14px;color:#6C6A62">옆으로 넘겨 보세요.</p>
+</div>
+<div class="rail wrap" style="padding-top:18px;padding-bottom:24px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory">
+<figure style="flex:0 0 min(74vw,300px);margin:0;scroll-snap-align:start"><img src="assets/unit_living.jpg" alt="거실" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">거실</figcaption></figure>
+<figure style="flex:0 0 min(74vw,300px);margin:0;scroll-snap-align:start"><img src="assets/unit_bedroom.jpg" alt="침실" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">침실</figcaption></figure>
+<figure style="flex:0 0 min(74vw,300px);margin:0;scroll-snap-align:start"><img src="assets/unit_subroom.jpg" alt="서브룸" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">서브룸</figcaption></figure>
+<figure style="flex:0 0 min(74vw,300px);margin:0;scroll-snap-align:start"><img src="assets/unit_bath.jpg" alt="욕실" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">욕실</figcaption></figure>
+<figure style="flex:0 0 min(74vw,300px);margin:0;scroll-snap-align:start"><img src="assets/unit_powder.jpg" alt="파우더 공간" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">파우더 공간</figcaption></figure>
+<figure style="flex:0 0 min(74vw,300px);margin:0;scroll-snap-align:start"><img src="assets/unit_dress.jpg" alt="드레스룸" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">드레스룸</figcaption></figure>
+<figure style="flex:0 0 min(74vw,300px);margin:0;scroll-snap-align:start"><img src="assets/unit_entrance.jpg" alt="현관" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">현관</figcaption></figure>
+</div>
+<div class="wrap" style="padding-top:12px;display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start;justify-content:center">
+<figure style="flex:0 1 280px;width:100%;max-width:280px;margin:0"><video src="assets/unit_video.mp4" poster="assets/unit_video_poster.jpg" autoplay muted loop playsinline data-auto="1" aria-label="모델 세대 내부 영상" style="display:block;width:100%;aspect-ratio:720/1136;object-fit:cover;background:#000"></video><figcaption class="cap">모델 세대 내부 (현장 촬영)</figcaption></figure>
+<figure style="flex:0 1 280px;width:100%;max-width:280px;margin:0"><video src="assets/lobby_video.mp4" poster="assets/lobby_video_poster.jpg" autoplay muted loop playsinline data-auto="1" aria-label="로비 홀 영상" style="display:block;width:100%;aspect-ratio:540/852;object-fit:cover;background:#000"></video><figcaption class="cap">로비 홀 (현장 촬영)</figcaption></figure>
+<figure style="flex:1 1 340px;max-width:420px;margin:0"><img src="assets/exterior_real.jpg" alt="PH1603 SEOCHO 간판이 보이는 건물 외관" style="display:block;width:100%;aspect-ratio:1100/789;object-fit:cover"><figcaption class="cap">PH1603 SEOCHO 외관 (현장 촬영)</figcaption></figure>
+</div>
+<div class="wrap"><p class="note" style="margin-bottom:0">※ 가구·소품·조명·미술품은 연출용이며, 계약 포함 여부는 공급계약서에 따릅니다.</p></div>
+</section>
+
+<!-- 06 COMMUNITY -->
+<section class="sec" style="background:#FFFFFF">
+<div class="wrap">
+<div class="lab"><b>06.</b>PRIVATE COMMUNITY</div>
+<h2 class="ttl">운동부터 휴식, 문화와 비즈니스까지<br>약 270평 프라이빗 커뮤니티</h2>
+<div class="row" style="margin:28px 0 0;align-items:center">
+<div style="flex:1.3 1 440px;min-width:0"><img src="assets/community_map.png" alt="커뮤니티 시설 배치도 (3D CG)" style="display:block;width:100%;aspect-ratio:1624/943;object-fit:cover"></div>
+<div style="flex:1 1 280px;min-width:0">
+<table class="tbl">
+<thead><tr><th>시설명</th></tr></thead>
+<tbody>
+<tr><td class="c">인포데스크 · 로비</td></tr>
+<tr><td class="c">수경 재배시설</td></tr>
+<tr><td class="c">사우나 · 피트니스 · 골프연습장</td></tr>
+<tr><td class="c">요가실 · 회의실 · 음악실</td></tr>
+<tr><td class="c">도서 라운지 · 비즈니스 라운지</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<div class="rail wrap" style="padding-top:24px;padding-bottom:8px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory">
+<figure style="flex:0 0 min(78vw,300px);margin:0;scroll-snap-align:start"><img src="assets/community_1.png" alt="인포메이션 (CG)" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover"><figcaption class="cap">인포메이션</figcaption></figure>
+<figure style="flex:0 0 min(78vw,300px);margin:0;scroll-snap-align:start"><img src="assets/community_2.png" alt="수경재배시설 (CG)" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover"><figcaption class="cap">수경재배시설</figcaption></figure>
+<figure style="flex:0 0 min(78vw,300px);margin:0;scroll-snap-align:start"><img src="assets/community_3.png" alt="피트니스 라운지 (CG)" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover"><figcaption class="cap">피트니스 라운지</figcaption></figure>
+<figure style="flex:0 0 min(78vw,300px);margin:0;scroll-snap-align:start"><img src="assets/community_4.png" alt="요가 룸 (CG)" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover"><figcaption class="cap">요가 룸</figcaption></figure>
+<figure style="flex:0 0 min(78vw,300px);margin:0;scroll-snap-align:start"><img src="assets/community_5.png" alt="비즈니스 라운지 (CG)" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover"><figcaption class="cap">비즈니스 라운지</figcaption></figure>
+</div>
+<div class="wrap"><p class="note">※ 커뮤니티 이미지는 CG로 실제 시공된 상품과 다를 수 있으며, 시설의 구성과 운영 방식은 운영 주체와 시기에 따라 달라질 수 있습니다.</p></div>
+</section>
+
+<!-- 07 HAUTE GALLERY -->
+<section class="sec" style="background:#F5F2EB;padding-bottom:40px">
+<div class="wrap">
+<div class="lab"><b>07.</b>HAUTE GALLERY</div>
+<h2 class="ttl">일상에 예술을 더하는<br>145평 오뜨갤러리</h2>
+<div class="row" style="margin:28px 0 0;align-items:center">
+<div style="flex:1.2 1 420px;min-width:0"><img src="assets/gallery_cg.png" alt="오뜨갤러리 외관 (CG)" style="display:block;width:100%;aspect-ratio:1016/622;object-fit:cover"><div class="cap">오뜨갤러리 외관 (CG)</div></div>
+<div style="flex:1 1 320px;min-width:0">
+<table class="tbl">
+<thead><tr><th style="width:30%">구분</th><th>주요 시설</th></tr></thead>
+<tbody>
+<tr><td class="k">1F</td><td class="c">갤러리 카페 · 전시장 · 라운지 · 굿즈존</td></tr>
+<tr><td class="k">2F</td><td class="c">전시 및 휴게공간 · 미팅룸 · 관장실</td></tr>
+</tbody>
+</table>
+<p style="margin:14px 0 0;font-size:15px;line-height:1.7;color:#3D3A33">1~2층 전용 약 145평 규모입니다. 분양 초기부터 전시 관람과 라운지를 함께 경험할 수 있는 전시관 운영이 기획되어 있습니다.</p>
+</div>
+</div>
+</div>
+<div class="rail wrap" style="padding-top:28px;padding-bottom:8px;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory">
+<figure style="flex:0 0 min(74vw,280px);margin:0;scroll-snap-align:start"><img src="assets/gallery_lounge1.jpg" alt="라운지 테이블 좌석" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">라운지 (현장 촬영)</figcaption></figure>
+<figure style="flex:0 0 min(74vw,280px);margin:0;scroll-snap-align:start"><img src="assets/gallery_lounge2.jpg" alt="라운지 소규모 모임 공간" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">라운지 (현장 촬영)</figcaption></figure>
+<figure style="flex:0 0 min(74vw,280px);margin:0;scroll-snap-align:start"><img src="assets/gallery_garden1.jpg" alt="단지 내 정원 산책로" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">정원 (현장 촬영)</figcaption></figure>
+<figure style="flex:0 0 min(74vw,280px);margin:0;scroll-snap-align:start"><img src="assets/gallery_garden2.jpg" alt="정원 너머 건물 전경" style="display:block;width:100%;aspect-ratio:3/4;object-fit:cover"><figcaption class="cap">정원 (현장 촬영)</figcaption></figure>
+</div>
+<div class="wrap"><p class="note" style="margin-bottom:0">※ 오뜨갤러리 외관은 CG이며 실제와 다를 수 있습니다. 전시 운영 계획과 시설 구성은 운영 주체와 시기에 따라 달라질 수 있습니다.</p></div>
+</section>
+
+<!-- CONTACT -->
+<section id="cta" style="background:#1A2438;color:#F5F2EB">
+<div class="wrap" style="padding-top:64px;padding-bottom:64px;text-align:center">
+<div class="kick" style="font-size:13px">PH1603 SEOCHO</div>
+<h2 style="margin:12px 0 0;font-size:clamp(28px,5.4vw,40px);font-weight:800;line-height:1.4;letter-spacing:-.025em">서초의 중심,<br>직접 보고 결정하세요</h2>
+<p style="margin:16px auto 0;max-width:520px;font-size:16px;line-height:1.85;color:#D9D4C6">방문 상담을 예약하시면 현장 모델 세대를 직접 보실 수 있습니다. 잔여 세대, 입주지원금, 잔금 유예 조건은 상담 시 안내해 드립니다.</p>
+<p style="margin:14px 0 0;font-size:15px;font-weight:700;color:#E3D3A8">방문 상담 시 백화점 상품권 1만원 (선착순 30명)</p>
+<p style="margin:22px auto 0;max-width:460px;font-size:14px;line-height:1.7;color:#C4C2BA">아래 '관심고객등록'에 성함과 연락처를 남겨 주시면 상담 연락을 드립니다. 개인정보 수집·이용 동의는 등록 화면에서 확인하실 수 있습니다.</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<section style="background:#E8E3D8;color:#5C5A52">
+<div class="wrap" style="padding-top:28px;padding-bottom:28px">
+<p style="margin:0;font-size:11.5px;line-height:1.8"><span style="font-weight:500">유의사항</span> ※ 본 페이지는 분양 상담을 위한 광고 페이지이며, 사업주체의 공식 홈페이지가 아닙니다. ※ 조감도, 평면도, 커뮤니티 이미지는 소비자의 이해를 돕기 위한 CG로 실제 시공된 상품과 다를 수 있으며, 설계 변경 등으로 달라질 수 있습니다. ※ 현장 사진과 영상은 모델 세대와 공용 공간에서 촬영한 것이며, 가구·가전·소품·조명·미술품은 연출용입니다. 계약 포함 여부는 공급계약서에 따릅니다. ※ 위치·규모·면적·시설 등 표기 내용은 분양 안내자료 기준이며 사업 진행 과정에서 변경될 수 있습니다. 확정 내용은 공급계약서와 관련 서류로 확인해 주세요. ※ 개발계획은 관계기관의 공식 발표 및 보도자료를 기초로 작성되었으며, 정책 및 사업 추진 상황에 따라 변경·지연 또는 취소될 수 있습니다. ※ 잔금 유예, 입주지원금, 상품권 등 상담 혜택은 사정에 따라 변경되거나 종료될 수 있으며, 대상과 세부 조건은 상담 시 안내해 드립니다. ※ 대출·세금 등 계약 조건은 개인 상황과 관련 법령에 따라 다르므로 상담 시 확인해 주세요. ※ 교통·생활 인프라의 거리와 소요 시간은 이동수단과 시간대에 따라 달라질 수 있습니다.</p>
+<div style="margin:16px 0 0;padding-top:12px;border-top:1px solid #D4CEBF;font-size:11.5px;line-height:1.8">분양상담 / 예약문의 · 대표번호 1666-8226</div>
+</div>
+</section>
+
+<!-- STICKY CALL BAR -->
+<div class="stk">
+<div class="stk-t">
+<div style="font-size:15px;font-weight:700">분양상담 / 예약문의</div>
+<div style="font-size:13px;color:#C9B27C">방문 상담 시 백화점 상품권 1만원 · 선착순 30명</div>
+</div>
+<a class="cta o" href="tel:16668226"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>전화상담</a>
+<a class="cta p" href="https://naver.me/GxrqhtqD" target="_blank" rel="noopener">관심고객등록</a>
+</div>
+
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('video[data-auto]').forEach(function(v) {
+    v.muted = true;
+    v.setAttribute('playsinline', '');
+    var p = v.play();
+    if (p && p.catch) p.catch(function() {});
+  });
+});
+</script>
+</body>
+</html>
